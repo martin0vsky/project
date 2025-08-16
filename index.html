@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centrum Business Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="lang-switcher">
+      <button id="plBtn">PL</button>
+      <button id="enBtn">EN</button>
+    </div>
+    <h1 id="mainTitle">Centrum Business Management</h1>
+    <p id="desc">Wybierz moduł, który Cię interesuje:</p>
+    <div class="menu">
+      <button onclick="showModule('terms')" id="termsBtn">Nauka pojęć</button>
+      <button onclick="showModule('planner')" id="plannerBtn">Planer projektów</button>
+      <button onclick="showModule('simulator')" id="simBtn">Symulator decyzji</button>
+      <button onclick="showModule('calculator')" id="calcBtn">Kalkulator finansowy</button>
+      <button onclick="showModule('swot')" id="swotBtn">Analiza SWOT</button>
+    </div>
+    <div id="content"></div>
+<script src="script.js"></script>
+</body>
+</html>
